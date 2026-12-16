@@ -15,13 +15,12 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ascent Solutions Group — AI-powered answering service for skilled trades. We answer your calls during the day, after hours, nights, and weekends so you never miss a customer." />
-  <title>Ascent Solutions Group | Plumber, HVAC and Electrician Answering Service</title>
+  <meta name="description" content="Fully managed AI phone answering for small businesses across the U.S. We answer in your business name, take a clear message, and send you a summary of every call. Plans from $129 a month." />
+  <title>AI Answering Service for Small Businesses | Ascent Solutions Group</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
   <style>
     /* ── RESET & BASE ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -651,6 +650,55 @@
       margin-top: 16px;
     }
   </style>
+  <style>
+    /* ── Dec 2026 additions ── */
+    .every-call { list-style: none; margin: 4px 0 18px; }
+    .every-call li { display: flex; gap: 10px; align-items: flex-start; font-size: .9rem; color: var(--text); margin-bottom: 12px; line-height: 1.45; }
+    .every-call li i { color: #2E7D32; margin-top: 3px; flex-shrink: 0; }
+
+    .industries { padding: 72px 0; background: #fff; }
+    .industry-list { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 900px; margin: 36px auto 0; }
+    .industry-list li { display: flex; align-items: center; gap: 12px; background: var(--gray-bg); border: 1px solid var(--gray-bdr); border-radius: var(--radius); padding: 14px 18px; font-weight: 600; color: var(--navy); font-size: .95rem; }
+    .industry-list li i { color: var(--orange); width: 20px; text-align: center; }
+    .eligibility { text-align: center; margin-top: 26px; color: var(--text-lt); font-size: .95rem; }
+    .eligibility i { color: var(--blue); margin-right: 6px; }
+    @media (max-width: 820px) { .industry-list { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .industry-list { grid-template-columns: 1fr; } }
+
+    .pricing-grid.three { grid-template-columns: repeat(3, 1fr); max-width: 1000px; }
+    .pricing-grid.three .price-overage { margin-bottom: 20px; }
+    @media (max-width: 820px) { .pricing-grid.three { grid-template-columns: 1fr; max-width: 440px; } }
+    .plans-include { max-width: 760px; margin: 32px auto 0; background: var(--gray-bg); border: 1px solid var(--gray-bdr); border-radius: 12px; padding: 24px 28px 10px; }
+    .plans-include h3 { font-family: 'Poppins', sans-serif; font-size: 1rem; color: var(--navy); margin-bottom: 14px; }
+    .plans-include .price-features { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin-bottom: 8px; }
+    @media (max-width: 640px) { .plans-include .price-features { grid-template-columns: 1fr; } }
+
+    .founder { max-width: 720px; margin: 0 auto; text-align: center; }
+    .founder p:not(.section-label) { color: var(--text-lt); font-size: 1rem; line-height: 1.75; margin-top: 14px; }
+
+    .enroll{background:var(--navy);color:#fff;padding:80px 24px;}
+    .enroll-inner{max-width:760px;margin:0 auto;}
+    .enroll-eyebrow{color:var(--orange);font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 8px;}
+    .enroll h2{font-family:'Poppins',sans-serif;font-size:2rem;line-height:1.2;margin:0 0 12px;color:#fff;}
+    .enroll-sub{color:#c9d4e8;font-size:1.05rem;line-height:1.6;margin:0 0 32px;}
+    .enroll-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow-lg);}
+    .enroll-form .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+    .enroll-form label{display:block;font-weight:600;font-size:.9rem;}
+    .enroll-form label input,.enroll-form label select,.enroll-form label textarea{display:block;width:100%;margin-top:6px;}
+    .enroll-form label>span{color:var(--orange);}
+    .enroll-form label.full{grid-column:1/-1;}
+    .enroll-form .opt{font-weight:400;font-style:normal;color:var(--text-lt);}
+    .enroll-form input,.enroll-form select,.enroll-form textarea{font-family:inherit;font-size:1rem;padding:11px 12px;border:1px solid var(--gray-bdr);border-radius:6px;font-weight:400;color:var(--text);background:#fff;}
+    .enroll-form input:focus,.enroll-form select:focus,.enroll-form textarea:focus{outline:2px solid var(--blue-lt);border-color:var(--blue-lt);}
+    .enroll-form .invalid{border-color:#C62828;background:#FFF5F5;}
+    .enroll-form button{grid-column:1/-1;justify-content:center;border:none;cursor:pointer;font-size:1rem;}
+    .enroll-note{grid-column:1/-1;font-size:.85rem;color:var(--text-lt);margin:6px 0 0;}
+    .enroll-note a{color:var(--blue);font-weight:600;}
+    .enroll .hp{position:absolute;left:-9999px;}
+    .enroll-success{grid-column:1/-1;background:#e6f4ea;border:1px solid #b7dfc4;color:#1e6b3a;padding:14px 16px;border-radius:6px;font-weight:600;display:none;}
+    .form-error{grid-column:1/-1;background:#FDECEA;border:1px solid #F5C2C0;color:#B71C1C;padding:12px 16px;border-radius:6px;font-weight:600;display:none;}
+    @media(max-width:640px){.enroll-form .grid{grid-template-columns:1fr;}.enroll-form{padding:22px;}}
+  </style>
 
   <link rel="canonical" href="https://ascentsolutionsgroup.org/" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -658,28 +706,29 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Ascent Solutions Group" />
-  <meta property="og:title" content="Plumber, HVAC and Electrician Answering Service | Ascent Solutions Group" />
-  <meta property="og:description" content="A 24/7 answering service for skilled trades — daytime, after hours, nights and weekends. Never miss a call." />
+  <meta property="og:title" content="AI Answering Service for Small Businesses | Ascent Solutions Group" />
+  <meta property="og:description" content="We answer in your business name, take a clear message, and send you a summary of every call. We set it up. We manage it. You run your business." />
   <meta property="og:url" content="https://ascentsolutionsgroup.org/" />
   <meta property="og:image" content="https://ascentsolutionsgroup.org/og-image.png" />
   <meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Plumber, HVAC and Electrician Answering Service | Ascent Solutions Group" />
+  <meta name="twitter:title" content="AI Answering Service for Small Businesses | Ascent Solutions Group" />
   <meta name="twitter:image" content="https://ascentsolutionsgroup.org/og-image.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Ascent Solutions Group","description":"AI-powered answering service for skilled trades. We answer calls during the day and after hours, capture caller details, flag emergencies, and send instant call summaries by text and email.","url":"https://ascentsolutionsgroup.org/","telephone":"+1-843-640-5084","email":"hello@ascentsolutionsgroup.org","image":"https://ascentsolutionsgroup.org/og-image.png","logo":"https://ascentsolutionsgroup.org/ASCENT_LOGO.svg","priceRange":"$149-$299","areaServed":[{"@type":"State","name":"South Carolina"},{"@type":"City","name":"Charleston"},{"@type":"City","name":"Columbia"},{"@type":"City","name":"Greenville"},{"@type":"City","name":"Spartanburg"},{"@type":"City","name":"Myrtle Beach"},{"@type":"City","name":"Hilton Head Island"}],"address":{"@type":"PostalAddress","addressRegion":"SC","addressCountry":"US"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"serviceType":"Telephone answering service for skilled trades","knowsLanguage":["en","es"],"sameAs":["https://www.facebook.com/profile.php?id=61592050141158"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ascentsolutionsgroup.org/#org","name":"Ascent Solutions Group","url":"https://ascentsolutionsgroup.org/","logo":"https://ascentsolutionsgroup.org/ASCENT_LOGO.svg","email":"hello@ascentsolutionsgroup.org","telephone":"+1-843-640-5084","sameAs":["https://www.facebook.com/profile.php?id=61592050141158","https://www.linkedin.com/company/146075092"]},{"@type":"Service","name":"Managed AI answering service","serviceType":"AI telephone answering service","description":"An AI receptionist answers in the client's business name, says it is an AI assistant, takes the caller's name, callback number and reason for calling, and sends the client a summary after every call. Not offered to medical or healthcare practices.","provider":{"@id":"https://ascentsolutionsgroup.org/#org"},"areaServed":{"@type":"Country","name":"United States"},"offers":[{"@type":"Offer","name":"Essentials","price":"129","priceCurrency":"USD","description":"200 minutes a month; extra minutes $0.40 each; $99 one-time setup"},{"@type":"Offer","name":"Standard","price":"229","priceCurrency":"USD","description":"500 minutes a month; extra minutes $0.35 each; $99 one-time setup"},{"@type":"Offer","name":"Busy","price":"399","priceCurrency":"USD","description":"1,000 minutes a month; extra minutes $0.30 each; $99 one-time setup"}]}]}</script>
 </head>
 <body>
 
 <!-- ══════════════ MOBILE NAV ══════════════ -->
 <div class="mobile-nav" id="mobileNav" onclick="closeMobileNav(event)">
   <div class="mobile-nav-panel">
-    <button class="mobile-nav-close" onclick="document.getElementById('mobileNav').classList.remove('open')">
+    <button class="mobile-nav-close" aria-label="Close menu" onclick="document.getElementById('mobileNav').classList.remove('open')">
       <i class="fa fa-times"></i>
     </button>
     <a href="#how-it-works">How It Works</a>
-    <a href="#benefits">Benefits</a>
+    <a href="#industries">Who We Help</a>
     <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
+    <a href="#contact">Request Information</a>
     <a href="tel:+18436405084" class="mobile-phone-link"><i class="fa fa-phone"></i> (843) 640-5084</a>
   </div>
 </div>
@@ -694,7 +743,7 @@
       </a>
       <ul class="navbar-links">
         <li><a href="#how-it-works">How It Works</a></li>
-        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#industries">Who We Help</a></li>
         <li><a href="#pricing">Pricing</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
@@ -702,11 +751,11 @@
         <a href="tel:+18436405084" class="navbar-phone">
           <i class="fa fa-phone"></i> (843) 640-5084
         </a>
-        <a href="#pricing" class="btn-primary" style="font-size:.85rem;padding:10px 20px;">
-          Get Started
+        <a href="#contact" class="btn-primary" style="font-size:.85rem;padding:10px 20px;">
+          Request Information
         </a>
       </div>
-      <button class="hamburger" onclick="document.getElementById('mobileNav').classList.add('open')">
+      <button class="hamburger" aria-label="Open menu" onclick="document.getElementById('mobileNav').classList.add('open')">
         <i class="fa fa-bars"></i>
       </button>
     </div>
@@ -720,59 +769,39 @@
       <div class="hero-content">
         <div class="hero-eyebrow">
           <i class="fa fa-circle-check" style="color:#7DDFFF"></i>
-          <span>24/7 Answering Service for Skilled Trades</span>
+          <span>Managed AI answering for small businesses</span>
         </div>
-        <h1>Never miss another customer call.</h1>
-        <p class="hero-sub">A 24/7 answering service built for skilled trades.</p>
-        <p>Whether you're under a sink, already on another call, or asleep, we answer in your company's name — daytime, after hours, nights, and weekends. We capture every detail, flag true emergencies, and text you the summary, so you never lose another job to voicemail.</p>
+        <h1>Professional AI Answering Services for Your Business</h1>
+        <p class="hero-sub">We set it up. We manage it. You run your business.</p>
+        <p>When you can't get to the phone, our AI receptionist answers in your business name, lets callers know it's an AI assistant, takes their name, number and what they need, and sends you a summary right after the call. You keep your own phone number.</p>
         <div class="hero-btns">
-          <a href="#pricing" class="btn-primary">Get Started &rarr;</a>
+          <a href="#contact" class="btn-primary">Request Information &rarr;</a>
           <a href="#how-it-works" class="btn-outline">See How It Works &#9654;</a>
         </div>
         <div class="hero-trust">
-          <div class="trust-item"><i class="fa fa-shield-halved"></i> 24/7 Coverage</div>
-          <div class="trust-item"><i class="fa fa-bolt"></i> Fast Response</div>
-          <div class="trust-item"><i class="fa fa-lock"></i> Secure &amp; Confidential</div>
-          <div class="trust-item"><i class="fa fa-language"></i> English &amp; Spanish</div>
+          <div class="trust-item"><i class="fa fa-robot"></i> Clearly an AI receptionist</div>
+          <div class="trust-item"><i class="fa fa-envelope"></i> Summary after every call</div>
+          <div class="trust-item"><i class="fa fa-phone"></i> Keep your number</div>
+          <div class="trust-item"><i class="fa fa-user-gear"></i> Set up and managed for you</div>
         </div>
       </div>
 
-      <!-- Demo Call Card -->
       <div class="call-card">
         <div class="call-card-header">
           <div>
-            <h4>Sample Call Summary</h4>
-            <p>Received Today at 11:47 PM</p>
+            <h4>What happens on every call</h4>
+            <p>The same steps, every time</p>
           </div>
-          <span class="badge">HIGH PRIORITY</span>
         </div>
         <div class="call-card-body">
-          <div class="call-section">
-            <div class="call-section-label"><i class="fa fa-user"></i> Caller Details</div>
-            <div class="call-row">
-              <span class="lbl">Name:</span><span class="val">Sarah Mitchell</span>
-              <span class="lbl">Phone:</span><span class="val">(555) 868-7421</span>
-              <span class="lbl">Location:</span><span class="val">456 Oak Avenue<br>Charleston, SC 29401</span>
-            </div>
-          </div>
-          <div class="call-section">
-            <div class="call-section-label"><i class="fa fa-droplet"></i> Plumbing Issue</div>
-            <div class="call-row">
-              <span class="lbl">Issue:</span><span class="val">Burst pipe in basement</span>
-              <span class="lbl">Details:</span><span class="val">Water coming through ceiling. Homeowner turned off main water.</span>
-              <span class="lbl">Urgency:</span><span class="val"><span class="urgency-chip"><i class="fa fa-triangle-exclamation"></i> Very High</span></span>
-            </div>
-          </div>
-          <div class="call-section">
-            <div class="call-section-label"><i class="fa fa-wrench"></i> Recommended Action</div>
-            <div class="call-notes">
-              <p>Dispatch recommended ASAP.<br>Customer has active leak and water damage risk.</p>
-            </div>
-          </div>
-          <div class="call-section call-notes">
-            <div class="call-section-label"><i class="fa fa-file-lines"></i> Caller Notes</div>
-            <p>No water in part of the house. Water heater not working. Customer wants earliest available plumber.</p>
-          </div>
+          <ul class="every-call">
+            <li><i class="fa fa-check"></i> Answers with your business name</li>
+            <li><i class="fa fa-check"></i> Tells callers they've reached an AI receptionist</li>
+            <li><i class="fa fa-check"></i> Takes their name, callback number and reason for calling</li>
+            <li><i class="fa fa-check"></i> Asks the extra questions you approve, one at a time</li>
+            <li><i class="fa fa-check"></i> Sends you a summary by email (text is optional)</li>
+            <li><i class="fa fa-check"></i> Tells anyone in immediate danger to hang up and call 911</li>
+          </ul>
           <a class="call-view-btn" href="#how-it-works" style="display:inline-block;text-decoration:none;text-align:center;">See How It Works &rarr;</a>
         </div>
       </div>
@@ -786,23 +815,23 @@
     <div class="features-grid">
       <div class="feature-item">
         <div class="feature-icon"><i class="fa fa-phone-volume"></i></div>
-        <h3>Answer daytime overflow</h3>
-        <p>On a job or already on the phone? We pick up so callers reach a friendly, professional voice instead of voicemail — and you keep the job.</p>
+        <h3>Catch the calls you miss</h3>
+        <p>On a job, with a customer, or closed for the day? Calls you can't get to go to your AI receptionist instead of voicemail.</p>
       </div>
       <div class="feature-item">
         <div class="feature-icon"><i class="fa fa-clipboard-list"></i></div>
-        <h3>Cover nights &amp; weekends</h3>
-        <p>After hours, weekends, and holidays — every call answered 24/7 in your company's name, exactly on the schedule you set.</p>
-      </div>
-      <div class="feature-item">
-        <div class="feature-icon"><i class="fa fa-bell"></i></div>
-        <h3>Prioritize urgent issues</h3>
-        <p>We flag emergencies like burst pipes, no heat, sparking panels, and sewer backups — and separate them from calls that can wait until morning.</p>
+        <h3>A clear message every time</h3>
+        <p>Callers are asked for their name, callback number and what they need, one question at a time, and the callback number gets confirmed.</p>
       </div>
       <div class="feature-item">
         <div class="feature-icon"><i class="fa fa-paper-plane"></i></div>
-        <h3>Send instant call summaries</h3>
-        <p>You receive clear, detailed call summaries by text and email right away — so you can dispatch and respond fast.</p>
+        <h3>A summary right after the call</h3>
+        <p>You get a summary of every call by email. Text summaries to your cell are optional and need a separate opt-in.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa fa-user-gear"></i></div>
+        <h3>Set up and managed for you</h3>
+        <p>We write your greeting and questions, you approve them, and we test everything before it goes live. No software for you to learn.</p>
       </div>
     </div>
   </div>
@@ -814,58 +843,57 @@
     <div class="how-header">
       <p class="section-label">Simple Process</p>
       <h2 class="section-title">How it works</h2>
-      <p class="section-sub" style="margin:0 auto;">From the moment your customer calls to the moment you get the alert — the whole process runs automatically, all day and after hours, every night, weekend, and holiday.</p>
+      <p class="section-sub" style="margin:0 auto;">Four steps from your first call with us to your first call summary.</p>
     </div>
     <div class="steps-grid">
       <div class="step">
         <div class="step-num">1</div>
-        <div class="step-icon"><i class="fa fa-phone"></i></div>
-        <h3>We answer</h3>
-        <p>Your calls are answered instantly by our AI agent in your company's name — daytime overflow and after hours, 24/7.</p>
+        <div class="step-icon"><i class="fa fa-comments"></i></div>
+        <h3>Tell us about your business</h3>
+        <p>Your hours, what callers usually ask, and what you need to know from each caller.</p>
       </div>
       <div class="step">
         <div class="step-num">2</div>
         <div class="step-icon"><i class="fa fa-clipboard-check"></i></div>
-        <h3>We collect</h3>
-        <p>We gather caller information, job details, service address, and urgency level.</p>
+        <h3>We build and test it</h3>
+        <p>We write your greeting and questions. You approve them, and we test your setup before it goes live.</p>
       </div>
       <div class="step">
         <div class="step-num">3</div>
-        <div class="step-icon"><i class="fa fa-triangle-exclamation"></i></div>
-        <h3>We prioritize</h3>
-        <p>We identify urgent problems and classify every call as Emergency or Non-Emergency.</p>
+        <div class="step-icon"><i class="fa fa-arrow-right-arrow-left"></i></div>
+        <h3>Forward your calls</h3>
+        <p>Keep your number. Forward calls when you're busy, when you're closed, or both. You're in control.</p>
       </div>
       <div class="step">
         <div class="step-num">4</div>
-        <div class="step-icon"><i class="fa fa-paper-plane"></i></div>
-        <h3>We deliver</h3>
-        <p>You receive an instant call summary by text and email — ready to act, no voicemail to dig through.</p>
+        <div class="step-icon"><i class="fa fa-envelope-open-text"></i></div>
+        <h3>Get your summaries</h3>
+        <p>After each call, the summary lands in your email, and on your cell too if you opt in to texts.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════ STATS BAR ══════════════ -->
-<section class="stats-bar">
+<!-- ══════════════ WHO WE HELP ══════════════ -->
+<section class="industries" id="industries">
   <div class="container">
-    <div class="stats-grid">
-      <div>
-        <div class="stat-num"><span>24</span>/7</div>
-        <div class="stat-label">Nights, weekends, holidays &mdash; plus daytime overflow</div>
-      </div>
-      <div>
-        <div class="stat-num">$<span>149</span></div>
-        <div class="stat-label">Flat per month. No per-call fees, ever.</div>
-      </div>
-      <div>
-        <div class="stat-num">$<span>0</span></div>
-        <div class="stat-label">Setup for founding clients &mdash; normally $99</div>
-      </div>
-      <div>
-        <div class="stat-num"><span>12</span></div>
-        <div class="stat-label">Months your founding rate stays locked</div>
-      </div>
+    <div class="how-header">
+      <p class="section-label">Who We Help</p>
+      <h2 class="section-title">Built for small businesses that can't always pick up</h2>
+      <p class="section-sub" style="margin:0 auto;">If customers call and you can't always answer, we can probably help. A few examples:</p>
     </div>
+    <ul class="industry-list">
+      <li><i class="fa fa-screwdriver-wrench"></i> Contractors and home services</li>
+      <li><i class="fa fa-broom"></i> Cleaning services</li>
+      <li><i class="fa fa-leaf"></i> Landscaping and lawn care</li>
+      <li><i class="fa fa-building"></i> Property managers</li>
+      <li><i class="fa fa-car"></i> Auto repair shops</li>
+      <li><i class="fa fa-scissors"></i> Salons and barbershops</li>
+      <li><i class="fa fa-paw"></i> Pet groomers</li>
+      <li><i class="fa fa-store"></i> Retail shops</li>
+      <li><i class="fa fa-briefcase"></i> Professional offices</li>
+    </ul>
+    <p class="eligibility"><i class="fa fa-circle-info"></i> We serve small businesses across the U.S. We don't serve medical or healthcare practices.</p>
   </div>
 </section>
 
@@ -873,180 +901,78 @@
 <section class="pricing" id="pricing">
   <div class="container">
     <div class="pricing-header">
-      <span class="pricing-note">&#9733; Founding offer: free setup + rate locked 12 months &nbsp;|&nbsp; limited to our first SC trade companies</span>
-      <p class="section-label">Transparent Pricing</p>
-      <h2 class="section-title">Simple plans for every trade</h2>
-      <p class="section-sub" style="margin:0 auto;">One flat monthly price — no per-call fees, no overages, no surprises, whether we answer 5 calls or 50. No long-term contract, cancel anytime.</p>
+      <p class="section-label">Pricing</p>
+      <h2 class="section-title">Simple monthly plans</h2>
+      <p class="section-sub" style="margin:0 auto;">Month to month, no long-term contract. Cancel with 30 days' notice. One-time $99 setup on every plan.</p>
     </div>
-    <div class="pricing-grid">
+    <div class="pricing-grid three">
 
-      <!-- AFTER-HOURS -->
       <div class="price-card">
         <div class="price-card-header">
-          <div class="price-tier">After-Hours</div>
-          <div class="price-amount"><sup>$</sup>149<sub>/mo</sub></div>
-          <div class="price-setup">Flat rate &middot; free setup for founding clients</div>
+          <div class="price-tier">Essentials</div>
+          <div class="price-amount"><sup>$</sup>129<sub>/mo</sub></div>
+          <div class="price-setup">+ $99 one-time setup</div>
         </div>
         <div class="price-body">
-          <div class="price-included">Nights, weekends &amp; holidays</div>
-          <ul class="price-features">
-            <li><i class="fa fa-check"></i> AI answering in your company&rsquo;s name</li>
-            <li><i class="fa fa-check"></i> Every call flagged as priority &amp; summarized</li>
-            <li><i class="fa fa-check"></i> Instant SMS &amp; email call summaries</li>
-            <li><i class="fa fa-check"></i> Google Sheets lead log</li>
-            <li><i class="fa fa-check"></i> Custom greeting &amp; approved script</li>
-            <li><i class="fa fa-check"></i> Bilingual &mdash; English &amp; Spanish answering</li>
-<li><i class="fa fa-check"></i> Safety escalation script (gas, CO, fire)</li>
-            <li><i class="fa fa-check"></i> Flat rate &mdash; no per-call fees, ever</li>
-            <li><i class="fa fa-check"></i> No long-term contract</li>
-          </ul>
-          <a href="#enroll" class="price-cta">Get Started</a>
+          <div class="price-included">200 minutes of calls a month</div>
+          <div class="price-overage">Extra minutes: <strong>$0.40/min</strong></div>
+          <a href="#contact" class="price-cta">Request Information</a>
         </div>
       </div>
 
-      <!-- 24/7 FULL COVERAGE (POPULAR) -->
-      <div class="price-card popular">
-        <div class="popular-badge">&#9733; Most Popular</div>
-        <div class="price-card-header" style="background:#EBF2FF;">
-          <div class="price-tier">24/7 Full Coverage</div>
-          <div class="price-amount"><sup>$</sup>299<sub>/mo</sub></div>
-          <div class="price-setup">Flat rate &middot; free setup for founding clients</div>
+      <div class="price-card">
+        <div class="price-card-header">
+          <div class="price-tier">Standard</div>
+          <div class="price-amount"><sup>$</sup>229<sub>/mo</sub></div>
+          <div class="price-setup">+ $99 one-time setup</div>
         </div>
         <div class="price-body">
-          <div class="price-included">Round-the-clock &mdash; daytime overflow + after-hours</div>
-          <ul class="price-features">
-            <li><i class="fa fa-check"></i> Everything in After-Hours, plus:</li>
-            <li><i class="fa fa-check"></i> Daytime overflow when you&rsquo;re on a job or the line</li>
-            <li><i class="fa fa-check"></i> Multi-contact routing (up to 3 numbers)</li>
-            <li><i class="fa fa-check"></i> Safety escalation script (gas, CO, fire)</li>
-            <li><i class="fa fa-check"></i> Active damage detection &amp; weekly summary</li>
-            <li><i class="fa fa-check"></i> Flat rate &mdash; unlimited calls (fair use)</li>
-          </ul>
-          <a href="#enroll" class="price-cta">Get Started</a>
+          <div class="price-included">500 minutes of calls a month</div>
+          <div class="price-overage">Extra minutes: <strong>$0.35/min</strong></div>
+          <a href="#contact" class="price-cta">Request Information</a>
         </div>
       </div>
+
+      <div class="price-card">
+        <div class="price-card-header">
+          <div class="price-tier">Busy</div>
+          <div class="price-amount"><sup>$</sup>399<sub>/mo</sub></div>
+          <div class="price-setup">+ $99 one-time setup</div>
+        </div>
+        <div class="price-body">
+          <div class="price-included">1,000 minutes of calls a month</div>
+          <div class="price-overage">Extra minutes: <strong>$0.30/min</strong></div>
+          <a href="#contact" class="price-cta">Request Information</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="plans-include">
+      <h3>Every plan includes</h3>
+      <ul class="price-features">
+        <li><i class="fa fa-check"></i> AI receptionist that answers in your business name</li>
+        <li><i class="fa fa-check"></i> Greeting and questions you approve</li>
+        <li><i class="fa fa-check"></i> Call summary by email after every call</li>
+        <li><i class="fa fa-check"></i> Optional text summaries to your cell</li>
+        <li><i class="fa fa-check"></i> Setup, testing and ongoing changes handled for you</li>
+        <li><i class="fa fa-check"></i> Month to month, 30 days' notice to cancel</li>
+      </ul>
     </div>
 
     <p class="pricing-disclaimer">
-      Both plans cover the schedule you approve. Founding clients get setup free (normally $99) and their monthly rate locked for 12 months. Flat monthly pricing with a fair-use policy &mdash; no per-call charges and no overage bills. Need multiple locations or unusually high volume? <a href="mailto:hello@ascentsolutionsgroup.org" style="color:var(--blue);font-weight:600;">Contact us for a custom quote.</a>
+      Minutes over your plan are billed at your plan's per-minute rate. No free trials. Not sure which plan fits? Call <a href="tel:+18436405084" style="color:var(--blue);font-weight:600;">(843) 640-5084</a> or request information below.
     </p>
   </div>
 </section>
 
-<!-- ══════════════ TESTIMONIALS ══════════════ -->
-<section class='enroll' id='enroll'>
-<style>
-.enroll{background:var(--navy);color:#fff;padding:80px 24px;}
-.enroll-inner{max-width:760px;margin:0 auto;}
-.enroll-eyebrow{color:var(--orange);font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 8px;}
-.enroll h2{font-family:'Poppins',sans-serif;font-size:2rem;line-height:1.2;margin:0 0 12px;color:#fff;}
-.enroll-sub{color:#c9d4e8;font-size:1.05rem;line-height:1.6;margin:0 0 32px;}
-.enroll-form{background:#fff;color:var(--text);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow-lg);}
-.enroll-form .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-.enroll-form label{display:flex;flex-direction:column;font-weight:600;font-size:.9rem;gap:6px;}
-.enroll-form label>span{color:var(--orange);}
-.enroll-form .check span{color:var(--text);font-weight:400;}
-.enroll-form input,.enroll-form select{font-family:inherit;font-size:1rem;padding:11px 12px;border:1px solid var(--gray-bdr);border-radius:6px;font-weight:400;color:var(--text);}
-.enroll-form input:focus,.enroll-form select:focus{outline:2px solid var(--blue-lt);border-color:var(--blue-lt);}
-.enroll-form .sms-box{grid-column:1/-1;margin:22px 0 6px;border:1px solid var(--gray-bdr);border-left:4px solid var(--orange);border-radius:6px;padding:18px 20px;background:var(--gray-bg);}
-.enroll-form .sms-box legend{font-family:'Poppins',sans-serif;font-weight:600;font-size:.95rem;padding:0 8px;color:var(--navy);}
-.enroll-form .check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;font-size:.92rem;line-height:1.5;}
-.enroll-form .check input{width:18px;height:18px;margin-top:2px;flex:none;}
-.enroll-form .mobile{margin-top:16px;}
-.enroll-form .fine{font-size:.78rem;color:var(--text-lt);line-height:1.5;margin:14px 0 0;}
-.enroll-form .fine a{color:var(--blue);}
-.enroll-note{grid-column:1/-1;font-size:.85rem;color:var(--text-lt);margin:18px 0 0;}
-.enroll-note a{color:var(--blue);font-weight:600;}
-.enroll .hp{position:absolute;left:-9999px;}
-.enroll-success{grid-column:1/-1;background:#e6f4ea;border:1px solid #b7dfc4;color:#1e6b3a;padding:14px 16px;border-radius:6px;font-weight:600;margin-bottom:6px;display:none;}
-@media(max-width:640px){.enroll-form .grid{grid-template-columns:1fr;}}
-</style>
-<div class='enroll-inner'>
-<p class='enroll-eyebrow'>Get Started</p>
-<h2>Enroll your business</h2>
-<p class='enroll-sub'>Tell us where to send your after-hours call summaries. <strong>Summaries are delivered by email by default</strong> &mdash; text alerts are optional and never required to use the service.</p>
-<form name='onboarding' method='POST' action='https://formspree.io/f/mykvojwd' class='enroll-form'>
-<input type='hidden' name='_subject' value='New Ascent enrollment request' />
-<input type='hidden' name='_next' value='https://ascentsolutionsgroup.org/?enrolled=1#enroll' />
-<p class='hp'><label>Leave blank: <input name='_gotcha' /></label></p>
-<div class='grid'>
-<div class='enroll-success' id='enrollSuccess'>Thanks! Your enrollment request was received. We will reach out shortly to finish setup.</div>
-<label>Business name <span>*</span><input type='text' name='business_name' required /></label>
-<label>Your name <span>*</span><input type='text' name='owner_name' required /></label>
-<label>Email for call summaries <span>*</span><input type='email' name='email' required /></label>
-<label>Best callback number <span>*</span><input type='tel' name='callback_number' required /></label>
-<label>Plan<select name='plan'><option>After-Hours &mdash; $149/mo</option><option>24/7 Full Coverage &mdash; $299/mo</option><option>Not sure yet</option></select></label>
-<label>After-hours coverage window<input type='text' name='coverage_window' placeholder='e.g. weeknights 6pm-8am + weekends' /></label>
-<fieldset class='sms-box'>
-<legend>Text message alerts &mdash; optional</legend>
-<label class='check'><input type='checkbox' name='sms_optin' value='yes' /><span>Yes, <strong>also</strong> text my call summaries to the mobile number below. I understand SMS is optional and <strong>not required</strong> to create an account or use the service &mdash; I will still receive every summary by email.</span></label>
-<label class='mobile'>Mobile number for text alerts <em style='font-weight:400;color:#4A5568'>(only if you checked the box)</em><input type='tel' name='sms_mobile' /></label>
-<p class='fine'>By checking the box you consent to receive automated SMS call-summary alerts from Ascent Solutions Group. Message frequency varies by call volume. Message &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/sms-terms">SMS Terms</a> and <a href='/privacy'>Privacy Policy</a>.</p>
-</fieldset>
-<button type='submit' class='btn-primary'>Submit enrollment</button>
-<p class='enroll-note'>Prefer to talk first? Call <a href='tel:+18436405084'>(843) 640-5084</a> or email <a href='mailto:hello@ascentsolutionsgroup.org'>hello@ascentsolutionsgroup.org</a>.</p>
-</div>
-</form>
-</div>
-<script>if(location.search.indexOf('enrolled=1')>-1){var s=document.getElementById('enrollSuccess');if(s){s.style.display='block';}}</script>
-</section>
-<section class="testimonials">
+<!-- ══════════════ ABOUT / FOUNDER ══════════════ -->
+<section class="testimonials" id="about">
   <div class="container">
-    <div class="testimonials-header">
-      <p class="section-label">Founding Clients</p>
-      <h2 class="section-title">Built for the way trade businesses actually work</h2>
-      <p style="max-width:620px;margin:14px auto 0;color:var(--text-lt);font-size:.95rem;line-height:1.65;">
-        We are taking on our first South Carolina trade clients right now.
-        That means you are not account #4,812 in somebody's queue.
-      </p>
-    </div>
-    <div class="testi-grid">
-
-      <div class="testi-card">
-        <p class="testi-text" style="font-style:normal;">
-          You get the owner of the company on the phone, not a support ticket.
-          When something needs adjusting at 6am on a Saturday, you text me and
-          I fix it.
-        </p>
-        <div class="testi-author">
-          <div class="testi-avatar">1</div>
-          <div>
-            <div class="testi-name">Direct line to the founder</div>
-            <div class="testi-company">Not a call center, not a chatbot queue</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="testi-card">
-        <p class="testi-text" style="font-style:normal;">
-          We build the greeting, the questions, and the coverage window around
-          how you actually run your day. You approve every word before a single
-          call is answered.
-        </p>
-        <div class="testi-author">
-          <div class="testi-avatar">2</div>
-          <div>
-            <div class="testi-name">Set up around your schedule</div>
-            <div class="testi-company">Your script, your hours, your company name</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="testi-card">
-        <p class="testi-text" style="font-style:normal;">
-          Setup is free instead of $99, and your monthly rate is locked for
-          12 months. All we ask in return is that you tell us honestly how it
-          is working after 30 days.
-        </p>
-        <div class="testi-author">
-          <div class="testi-avatar">3</div>
-          <div>
-            <div class="testi-name">Founding rate, locked 12 months</div>
-            <div class="testi-company">Free setup, no long-term contract</div>
-          </div>
-        </div>
-      </div>
-
+    <div class="founder">
+      <p class="section-label">About Ascent</p>
+      <h2 class="section-title">You work with the founder, not a ticket queue</h2>
+      <p>Hi, I'm Karen Cotton, founder of Ascent Solutions Group. After more than 20 years as an office manager and administrator, I know how many customers slip away when nobody picks up the phone.</p>
+      <p>I set up every account myself, test it with you, and manage it from there. When something needs to change, you reach me.</p>
     </div>
   </div>
 </section>
@@ -1061,105 +987,75 @@
       </div>
 
       <div class="faq-item">
-        <button class="faq-question"><span>Do you only answer after hours, or during the day too?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>Both. You choose your coverage window. Many trade companies use Ascent for daytime overflow — when you're on a job or already on another call — as well as full after-hours, nights, weekends, and holidays. We answer whenever you can't get to the phone.</p></div>
+        <button class="faq-question"><span>Will callers think they're talking to a real person?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>No. Your greeting tells callers they've reached an AI receptionist, and it will say so again if anyone asks.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>Do you answer callers in Spanish?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>Yes. Callers can choose to continue in Spanish. We can answer entirely in English, entirely in Spanish, or give every caller the choice &mdash; based on what you set for your business. Bilingual coverage is available on every plan, at no extra charge.</p></div>
+        <button class="faq-question"><span>What information does it collect?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>The caller's name, best callback number and reason for calling, plus any extra questions you approve. It asks one question at a time and confirms the callback number. It never asks for card numbers, passwords, Social Security numbers or medical details.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>Do you answer calls in my company's name?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>Yes. We answer every call using your approved greeting and your company name. Callers will not know they are speaking with an answering service unless you choose to disclose that.</p></div>
+        <button class="faq-question"><span>How do I get my messages?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>By email, right after each call. If you'd also like a text summary on your cell, you can opt in separately on our <a href="/sms-opt-in" style="color:var(--blue);">SMS opt-in page</a>. Texts are optional and never required to use the service.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>What details do you collect on every call?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>We capture caller name, callback number, service address, city, type of issue, whether there is active damage, and the caller's urgency level. You receive a structured summary for every call.</p></div>
+        <button class="faq-question"><span>Do I keep my phone number?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Yes. You keep your number and forward calls to us when you're busy, when you're closed, or both. You decide when the forwarding is on.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>How quickly will I receive the call summary?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>Emergency call summaries are sent immediately via SMS and email as soon as the call completes — typically within seconds. Non-emergency summaries follow the same process.</p></div>
+        <button class="faq-question"><span>Does it book appointments or send someone out?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>No. It doesn't book appointments, dispatch anyone, give arrival times, quote prices on its own or give professional advice. It answers from the information you approve, takes a clear message, and you follow up.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>How are emergency calls handled?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>Calls are classified as Emergency if the caller reports active leaking, flooding, burst pipes or sewage backup for plumbing; no heat in freezing weather, no cooling in extreme heat, or a gas smell for HVAC; and burning smells, sparking outlets or panels, or partial power loss for electrical. If a caller mentions a gas smell, fire, smoke, or carbon monoxide, they are directed to call 911 first — and you are still notified immediately.</p></div>
+        <button class="faq-question"><span>What happens in an emergency?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Ascent is not an emergency service. If a caller mentions a fire, a gas smell, carbon monoxide, an electrical hazard or a medical emergency, the receptionist tells them to hang up and call 911 right away.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>Does Ascent dispatch my technicians?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>No. Ascent answers, documents, classifies, and routes calls. Dispatch decisions, technician scheduling, and service response remain entirely with your business. We never promise a technician is on the way unless you specifically authorize that language.</p></div>
+        <button class="faq-question"><span>Do you work with medical or healthcare offices?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>No. We don't serve medical or healthcare practices.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>Is there a long-term contract?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>No long-term contracts. Both plans are billed monthly and you can cancel at any time. Setup is normally a one-time $99, but it is free for founding clients — and there are no per-call or overage charges.</p></div>
+        <button class="faq-question"><span>Is there a free trial or demo?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>No, we don't offer free trials or public demos. Request information and Karen will walk you through how it works, then test your setup with you before it goes live.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>Can I choose when you answer my calls?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>Yes. During onboarding you set exactly when we answer — daytime overflow, after hours, nights, weekends, holidays, or any mix. We only answer according to your approved schedule.</p></div>
+        <button class="faq-question"><span>Are calls recorded?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>No. Call recording is turned off. Our voice platform keeps a written transcript and summary of each call so your message can be delivered, with sensitive details redacted. See our <a href="/privacy" style="color:var(--blue);">Privacy Policy</a>.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-question"><span>Are there per-call fees or limits?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>No. Your plan is one flat monthly price with no per-call charges and no overage bills — you pay the same whether we answer 5 calls or 50. A light fair-use policy applies only to catch extreme outliers, and we will always talk to you first. We never drop a call.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question"><span>How do I get started?</span><i class="fa fa-chevron-down"></i></button>
-        <div class="faq-answer"><p>Get started using the button above, or call us at (843) 640-5084, or email hello@ascentsolutionsgroup.org. We'll walk you through setup, configure your script, run test calls, and have you live typically within 3–5 business days.</p></div>
+        <button class="faq-question"><span>How much does it cost?</span><i class="fa fa-chevron-down"></i></button>
+        <div class="faq-answer"><p>Plans are $129, $229 or $399 a month depending on how many minutes you need, plus a one-time $99 setup. It's month to month with 30 days' notice to cancel. See <a href="#pricing" style="color:var(--blue);">Pricing</a> for the details.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════════ SMS / TWILIO LEGAL ══════════════ -->
-<section class="sms-legal" id="sms-terms">
-  <div class="container">
-    <div class="sms-legal-inner">
-      <div class="sms-legal-header">
-        <div class="icon-wrap"><i class="fa fa-mobile-screen-button"></i></div>
-        <div>
-          <h2>SMS Messaging &amp; Communications Compliance</h2>
-          <p>Transparency about how text message alerts work within our service</p>
-        </div>
-      </div>
-
-      <div class="legal-blocks">
-        <div class="legal-block">
-          <h4>SMS Opt-In &amp; Consent</h4>
-          <p>SMS is optional. Every client receives after-hours call summaries by email. Clients who also want summaries by text opt in separately on our SMS opt-in page by checking a box that is unchecked by default. Consent to receive SMS is not a condition of purchasing, starting, or continuing our service, and is not required to complete any transaction — clients who do not opt in receive the same service at the same price. You may withdraw consent at any time by replying STOP, with no effect on your answering service.</p>
-          <p style="margin-top:8px;">Consent to receive SMS is not a condition of purchasing our service. You may opt out at any time by replying <strong>STOP</strong> to any message or by contacting us directly.</p>
-        </div>
-        <div class="legal-block">
-          <h4>Message Frequency &amp; Rates</h4>
-          <ul>
-            <li>Message frequency varies based on your call volume. You will receive one SMS alert per handled call, plus any scheduled weekly reports you have enabled.</li>
-            <li><strong>Message and data rates may apply</strong> depending on your mobile carrier and plan.</li>
-            <li>Ascent Solutions Group is not responsible for charges imposed by your wireless carrier.</li>
-            <li>For questions about your carrier's rates, contact your mobile provider directly.</li>
-          </ul>
-        </div>
-        <div class="legal-block">
-          <h4>How to Opt Out (STOP)</h4>
-          <p>To stop receiving SMS notifications at any time, reply <strong>STOP</strong> to any message we send. You will receive a one-time confirmation that your opt-out request has been processed. After that, no further messages will be sent to that number unless you re-enroll.</p>
-          <p style="margin-top:8px;">To re-enroll, text <strong>START</strong> to our messaging number or contact us at hello@ascentsolutionsgroup.org.</p>
-        </div>
-        <div class="legal-block">
-          <h4>Help &amp; Support</h4>
-          <p>For assistance with SMS messaging, reply <strong>HELP</strong> to any text message or contact us:</p>
-          <ul style="margin-top:6px;">
-            <li>📞 <a href="tel:+18436405084" style="color:var(--blue);font-weight:600;">(843) 640-5084</a></li>
-            <li>✉️ <a href="mailto:hello@ascentsolutionsgroup.org" style="color:var(--blue);font-weight:600;">hello@ascentsolutionsgroup.org</a></li>
-            <li>Monday–Friday 9 AM–5 PM ET</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="legal-full">
-        <h4>Important Disclosures — SMS Messaging via Twilio</h4>
-        <p>Ascent Solutions Group uses Twilio, Inc. as its SMS messaging infrastructure provider to deliver call summary alerts and service notifications to enrolled clients. By using our service, you acknowledge that your phone number and call-related data may be processed by Twilio in accordance with <strong>Twilio's Acceptable Use Policy</strong> and <strong>Twilio's Messaging Policy</strong>.</p>
-        <p><strong>End-Consumer SMS Notice:</strong> Where our service delivers optional confirmation text messages to your customers (the callers who contact your business after hours), those messages are sent only when you have authorized this feature and confirmed that your customers have appropriate notice that they may receive a text. You, as the business client, are responsible for ensuring that any confirmation texts to your customers comply with the Telephone Consumer Protection Act (TCPA) and all applicable carrier guidelines. Ascent Solutions Group will only send customer-facing messages on your behalf when this feature is explicitly enabled and authorized in your account settings.</p>
-        <p><strong>TCPA Compliance:</strong> Ascent Solutions Group is committed to compliance with the Telephone Consumer Protection Act (TCPA), the CAN-SPAM Act, and all CTIA Messaging Principles. We do not send unsolicited text messages. All SMS communications are sent only to individuals who have provided express written consent. If you believe you have received a message in error, please contact us immediately at hello@ascentsolutionsgroup.org or reply STOP to opt out.</p>
-        <p><strong>Data &amp; Privacy:</strong> Phone numbers collected for SMS notification purposes are used solely for delivering call alerts related to your Ascent Solutions Group account. We do not sell or share your phone number with third parties for marketing purposes. For full details, please review our <a href='/privacy' style='color:var(--blue);font-weight:600;'>Privacy Policy</a> and <a href='/terms' style='color:var(--blue);font-weight:600;'>Terms of Service</a>.</p>
-      </div>
-    </div>
-  </div>
+<!-- ══════════════ REQUEST INFORMATION ══════════════ -->
+<section class="enroll" id="contact">
+<div class="enroll-inner">
+<p class="enroll-eyebrow">Request Information</p>
+<h2>Tell us a little about your business</h2>
+<p class="enroll-sub">Karen will reach out to talk it through. This only asks for information. It doesn't sign you up for anything.</p>
+<form name="request-info" method="POST" action="https://formspree.io/f/mykvojwd" class="enroll-form" id="requestForm" novalidate>
+<input type="hidden" name="_subject" value="Ascent information request" />
+<input type="hidden" name="_next" value="https://ascentsolutionsgroup.org/?sent=1#contact" />
+<p class="hp"><label>Leave blank: <input name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+<div class="grid">
+<div class="enroll-success" id="sentMsg" role="status">Thanks! Your request came through. Karen will be in touch soon.</div>
+<div class="form-error" id="formError" role="alert">Please fill in your name, business name, email and type of business.</div>
+<label>Your name <span>*</span><input type="text" name="name" required autocomplete="name" /></label>
+<label>Business name <span>*</span><input type="text" name="business_name" required autocomplete="organization" /></label>
+<label>Email <span>*</span><input type="email" name="email" required autocomplete="email" /></label>
+<label>Phone <em class="opt">(optional)</em><input type="tel" name="phone" autocomplete="tel" /></label>
+<label>Type of business <span>*</span><input type="text" name="business_type" required placeholder="e.g. landscaping, cleaning, auto repair" /></label>
+<label>When do you need calls answered?<select name="coverage"><option value="">Choose one</option><option>After hours</option><option>When I'm busy</option><option>Both</option><option>Not sure yet</option></select></label>
+<label class="full">About how many calls do you get a week?<select name="weekly_calls"><option value="">Choose one</option><option>Under 25</option><option>25 to 75</option><option>75 to 150</option><option>More than 150</option><option>Not sure</option></select></label>
+<label class="full">Anything else you'd like us to know? <em class="opt">(optional)</em><textarea name="message" rows="4"></textarea></label>
+<button type="submit" class="btn-primary">Request Information</button>
+<p class="enroll-note">Prefer to talk first? Call <a href="tel:+18436405084">(843) 640-5084</a> or email <a href="mailto:hello@ascentsolutionsgroup.org">hello@ascentsolutionsgroup.org</a>.</p>
+</div>
+</form>
+</div>
 </section>
 
 <!-- ══════════════ BOTTOM CTA ══════════════ -->
@@ -1167,11 +1063,11 @@
   <div class="container">
     <div class="cta-inner">
       <div class="cta-text">
-        <h2>Don't miss another customer call.</h2>
-        <p>We're here when your customers need you most.</p>
+        <h2>Missed calls are missed customers.</h2>
+        <p>We set it up. We manage it. You run your business.</p>
       </div>
       <div class="cta-actions">
-        <a href="#pricing" class="btn-primary">Get Started &rarr;</a>
+        <a href="#contact" class="btn-primary">Request Information &rarr;</a>
         <div class="cta-phone"><i class="fa fa-phone"></i> Or call &nbsp;<a href="tel:+18436405084" style="color:#fff;font-weight:700;">(843) 640-5084</a></div>
       </div>
     </div>
@@ -1185,61 +1081,48 @@
       <div class="footer-brand">
         <img src="ASCENT_LOGO.svg" alt="Ascent Solutions Group" onerror="this.style.display='none';this.nextElementSibling.style.display='block'" />
         <span style="display:none;font-family:'Poppins',sans-serif;font-weight:800;color:#fff;font-size:1.1rem;">ASCENT SOLUTIONS GROUP</span>
-        <p style="margin-top:12px;">AI-powered answering service for skilled trades — daytime, after hours, and 24/7. Built for small trade companies in South Carolina and beyond.</p>
+        <p style="margin-top:12px;">Fully managed AI phone answering for small businesses across the U.S. We don't serve medical or healthcare practices.</p>
         <div class="contact-links">
           <a href="tel:+18436405084"><i class="fa fa-phone"></i> (843) 640-5084</a>
           <a href="mailto:hello@ascentsolutionsgroup.org"><i class="fa fa-envelope"></i> hello@ascentsolutionsgroup.org</a>
-          <span><i class="fa fa-map-pin"></i> South Carolina, USA</span>
         </div>
       </div>
       <div class="footer-col">
-        <h4>Services</h4>
+        <h4>Company</h4>
         <ul>
           <li><a href="#how-it-works">How It Works</a></li>
-          <li><a href="#benefits">Benefits</a></li>
-          <li><a href="#pricing">Pricing Plans</a></li>
-          <li><a href="mailto:hello@ascentsolutionsgroup.org">Get Started</a></li>
+          <li><a href="#industries">Who We Help</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>We Answer For</h4>
+        <h4>Get in Touch</h4>
         <ul>
-          <li><span>Residential Plumbers</span></li>
-          <li><span>Emergency Plumbing</span></li>
-          <li><span>Drain &amp; Sewer Services</span></li>
-          <li><span>Water Heater Companies</span></li>
-          <li><a href="/hvac-answering-service-sc">HVAC</a></li>
-          <li><a href="/electrician-answering-service-sc">Electricians</a></li>
+          <li><a href="#contact">Request Information</a></li>
+          <li><a href="tel:+18436405084">Call (843) 640-5084</a></li>
+          <li><a href="mailto:hello@ascentsolutionsgroup.org">Email us</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Service Areas</h4>
+        <h4>Legal</h4>
         <ul>
-          <li><a href="/plumber-answering-service-charleston-sc">Charleston</a></li>
-          <li><a href="/plumber-answering-service-columbia-sc">Columbia</a></li>
-          <li><a href="/plumber-answering-service-greenville-sc">Greenville / Spartanburg</a></li>
-          <li><a href="/plumber-answering-service-myrtle-beach-sc">Myrtle Beach</a></li>
-          <li><a href="/plumber-answering-service-hilton-head-sc">Hilton Head</a></li>
-          <li><span>Nationwide Coverage</span></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+          <li><a href="/sms-terms">SMS Terms</a></li>
+          <li><a href="/sms-opt-in">SMS Opt-In</a></li>
+          <li><a href="/accessibility">Accessibility</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <div class="footer-copy">
-        &copy; 2026 Ascent Solutions Group. All rights reserved.<br>
-        Answering Service for Skilled Trades | South Carolina
-      </div>
-      <div class="footer-legal-links">
-        <a href='/privacy'>Privacy Policy</a>
-        <a href='/terms'>Terms of Service</a>
-        <a href="#sms-terms">SMS Terms</a>
-        <a href="/accessibility">Accessibility</a>
-        
-        <a href="mailto:hello@ascentsolutionsgroup.org">Contact Us</a>
+        &copy; 2026 Ascent Solutions Group. All rights reserved.
       </div>
       <div class="footer-sms-notice">
-        <strong style="color:rgba(255,255,255,.4);">SMS DISCLOSURE:</strong> Ascent Solutions Group sends after-hours call alerts by email to all clients; SMS delivery is optional and requires a separate opt-in at ascentsolutionsgroup.org/sms-opt-in. Consent to receive SMS is not a condition of purchasing or using our service, and opting out does not affect your service. Message frequency varies by call volume. Message and data rates may apply. Reply STOP to opt out at any time. Reply HELP for assistance. Carrier is not liable for delayed or undelivered messages. SMS messaging is provided via Twilio, Inc. and subject to Twilio's Acceptable Use Policy. Consent to receive SMS is not required as a condition of service. See our <a href='/privacy' style='color:rgba(255,255,255,.45);text-decoration:underline;'>Privacy Policy</a> and <a href='/terms' style='color:rgba(255,255,255,.45);text-decoration:underline;'>Terms of Service</a> for full details.
+        <strong style="color:rgba(255,255,255,.4);">TEXT MESSAGES:</strong> Call summaries go to every client by email. Text summaries are optional and need a separate opt-in at <a href="/sms-opt-in" style="color:rgba(255,255,255,.45);text-decoration:underline;">ascentsolutionsgroup.org/sms-opt-in</a>. Consent to receive texts is not a condition of purchase. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. See our <a href="/sms-terms" style="color:rgba(255,255,255,.45);text-decoration:underline;">SMS Terms</a> and <a href="/privacy" style="color:rgba(255,255,255,.45);text-decoration:underline;">Privacy Policy</a>.
       </div>
     </div>
   </div>
@@ -1247,11 +1130,11 @@
 
 <script>
   // FAQ accordion
-  document.querySelectorAll('.faq-question').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const item = btn.closest('.faq-item');
-      const isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+  document.querySelectorAll('.faq-question').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function (el) { el.classList.remove('open'); });
       if (!isOpen) item.classList.add('open');
     });
   });
@@ -1264,9 +1147,9 @@
   }
 
   // Smooth scroll for anchor links
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      const target = document.querySelector(a.getAttribute('href'));
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      var target = document.querySelector(a.getAttribute('href'));
       if (target) {
         e.preventDefault();
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1274,6 +1157,30 @@
       }
     });
   });
+
+  // Request form: required-field check and thank-you message
+  (function () {
+    var form = document.getElementById('requestForm');
+    var err = document.getElementById('formError');
+    form.addEventListener('submit', function (e) {
+      var ok = true;
+      form.querySelectorAll('[required]').forEach(function (f) {
+        var bad = !f.value.trim() || (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
+        f.classList.toggle('invalid', bad);
+        if (bad) ok = false;
+      });
+      if (!ok) {
+        e.preventDefault();
+        err.style.display = 'block';
+        err.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else {
+        err.style.display = 'none';
+      }
+    });
+    if (location.search.indexOf('sent=1') > -1) {
+      document.getElementById('sentMsg').style.display = 'block';
+    }
+  })();
 </script>
 </body>
 </html>
